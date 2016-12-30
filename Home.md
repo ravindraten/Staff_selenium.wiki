@@ -1,0 +1,20 @@
+### **Welcome to the Staff_selenium wiki!**
+
+Start the Application by cloning the application into a folder
+https://github.com/PA-Reporting/staff
+
+## How to execute the tests?
+- Clone the repository into a folder on your system.
+- Then Import the "Staff" project in eclipse IDE.
+- Now once ready, maven update the project to download all the required artifacts.
+- Next start the webdriver on your local by using the following command.
+"java -jar selenium-server-standalone-2.53.1.jar"
+
+## How to execute the same test on different browsers.
+- download and place the chrome and IE drivers in a folder.
+- In CommonFunctions.java file in openBroser() method change the chrome driver path 
+EX: System.setProperty("webdriver.chrome.driver","C:\\Windows\\chromedriver.exe");
+- repeat the same step for adding Microsoft edge (Only on Windows 10) and for Internet explorer.
+- Next in testng.xml key in the required browser value.
+- right click the xml and runAs--> TestNG suite
+
