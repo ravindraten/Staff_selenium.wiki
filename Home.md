@@ -14,7 +14,7 @@ https://github.com/PA-Reporting/staff
 ## How to execute the same test on different browsers?
 - Download and place the chrome and IE drivers in a folder. http://www.seleniumhq.org/download/
 - In CommonFunctions.java file in openBroser() method change the chrome driver path 
-EX: System.setProperty("webdriver.chrome.driver","C:\\Windows\\chromedriver.exe");
+**   EX: System.setProperty("webdriver.chrome.driver","C:\\Windows\\chromedriver.exe");**
 - repeat the same step for adding Microsoft edge (Only on Windows 10) and for Internet explorer.
 - Next in testng.xml key in the required browser value.
 - right click the xml and runAs--> TestNG suite
