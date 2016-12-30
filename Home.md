@@ -9,7 +9,7 @@ https://github.com/PA-Reporting/staff
 - Now once ready, maven update the project to download all the required artifacts.
 - Next start the webdriver on your local by using the following command.
 "java -jar selenium-server-standalone-2.53.1.jar"
--right click the xml and runAs--> TestNG suite
+- right click the xml and runAs--> TestNG suite
 
 ## How to execute the same test on different browsers?
 - download and place the chrome and IE drivers in a folder.
