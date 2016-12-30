@@ -5,7 +5,7 @@ https://github.com/PA-Reporting/staff
 
 ## How to execute the tests?
 - Clone the repository into a folder on your system.
-- Then Import the "Staff" project in eclipse IDE.
+- Then Import the "Staff" project in Eclipse IDE.
 - Now once ready, maven update the project to download all the required artifacts.
 - Next start the webdriver on your local by using the following command.
 "java -jar selenium-server-standalone-2.53.1.jar"
