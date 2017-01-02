@@ -10,6 +10,7 @@ Application link: https://github.com/PA-Reporting/staff
 - Clone the repository into a folder on your system.
 - Then, import the "Staff" project in Eclipse IDE.
 - Now once ready, update the Maven project to download all the required artifacts.
+- Download selenium webdriver from below link and place it into a particular folder. http://www.seleniumhq.org/download/
 - Next, start webdriver on your local by using following command-
 "java -jar selenium-server-standalone-2.53.1.jar"
 - Right click testng.xml and runAs--> TestNG suite
