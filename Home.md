@@ -1,7 +1,7 @@
 ### **Welcome to the Staff_selenium wiki!**
-
-Start the Application by cloning the application into a folder
+Clone the application into a folder and then start the application using the command java -jar guru*******.jar
 https://github.com/PA-Reporting/staff
+
 
 ## How to execute the tests?
 - Clone the repository into a folder on your system.
