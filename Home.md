@@ -14,7 +14,7 @@ Application link: https://github.com/PA-Reporting/staff
 "java -jar selenium-server-standalone-2.53.1.jar"
 - Right click testng.xml and runAs--> TestNG suite
 
-## How to execute the same test on different browsers?
+## How to execute same test on different browsers?
 - Download and place chrome and IE drivers in a folder. http://www.seleniumhq.org/download/
 - Under CommonFunctions.java file in openBroser() method change chrome driver path         
 **EX: System.setProperty("webdriver.chrome.driver","C:\\Windows\\chromedriver.exe");**
