@@ -3,7 +3,7 @@ Clone the application into a folder and then start the application using the com
 
 java -jar guru*******.jar
 
-https://github.com/PA-Reporting/staff
+application link: https://github.com/PA-Reporting/staff
 
 
 ## How to execute the tests?
