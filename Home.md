@@ -10,17 +10,17 @@ Application link: https://github.com/PA-Reporting/staff
 - Clone the repository into a folder on your system.
 - Then, import the "Staff" project in Eclipse IDE.
 - Now once ready, update the Maven project to download all the required artifacts.
-- Next, start the webdriver on your local by using the following command-
+- Next, start webdriver on your local by using following command-
 "java -jar selenium-server-standalone-2.53.1.jar"
-- Right click the xml and runAs--> TestNG suite
+- Right click testng.xml and runAs--> TestNG suite
 
 ## How to execute the same test on different browsers?
 - Download and place chrome and IE drivers in a folder. http://www.seleniumhq.org/download/
 - Under CommonFunctions.java file in openBroser() method change chrome driver path         
 **EX: System.setProperty("webdriver.chrome.driver","C:\\Windows\\chromedriver.exe");**
 - Repeat the above steps for adding Microsoft edge (Only on Windows 10) and for Internet explorer.
-- Next, inside testng.xml file key-in the required browser value parameter.
-- Right click the xml and runAs--> TestNG suite
+- Enter the browser value parameter in testng.xml file
+- Right click testng.xml and runAs--> TestNG suite
 
 ## How to execute single test?
 - Open testng.xml
