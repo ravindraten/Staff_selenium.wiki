@@ -1,5 +1,7 @@
 ### **Welcome to the Staff_selenium wiki!**
-Clone the application into a folder and then start the application using the command java -jar guru*******.jar
+Clone the application into a folder and then start the application using the command 
+
+java -jar guru*******.jar
 
 https://github.com/PA-Reporting/staff
 
