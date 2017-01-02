@@ -35,4 +35,7 @@ Application link: https://github.com/PA-Reporting/staff
 5. Login/Logout as existing user.
 6. Different browser tests.
 
-
+## Advantages of this framework
+1. All tests can be run on multiple browsers at the same time when Selenium grid is configured.
+2. Common functions are written in one file and re-used in different tests.
+3. Easy maintenance.
