@@ -23,3 +23,13 @@ https://github.com/PA-Reporting/staff
 - Open testng.xml
 - A sample method tag is been commented. Un-comment and then execute the xml to run single method
 
+
+## Test Coverage:(14 Tests)
+1. Register New User. 
+2. View, edit, delete and query of both Staff and Branches. 
+3. Pagination is enabled when viewing the Staff. 
+4. The logged in account information can be viewed/edited from the Account Menu. 
+5. Login/Logout as existing user
+6. Different browser tests.
+
+
